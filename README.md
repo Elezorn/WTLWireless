@@ -407,7 +407,8 @@ macOS 15 Sequoia has the older IO80211 generation (190 request slots, other payl
 part's allow-list holds 24H32 (xnu-11417.140.69.712.69~1), 24H241 (xnu-11417.140.69.713.47~2) and 24H326
 (xnu-11417.140.69.714.21~3), each with its class sizes: the three builds have the same headers, and `tools/abi-plist.py --same-as` lists every Sequoia build that does. 15.8
 (24H23) runs 15.8.1's kernel and 15.8.2 (24H230, 24H232) runs 15.8.3's, so they match the same entries; not tested on
-either. For a Mac
+either. Booted on a Dell Latitude 5421 (MT7925) on 24H32, 24H241 and 24H326: Wi-Fi menu and joins with Private Wi-Fi
+Address on and off on all three, macOS Recovery joins on 24H32 and 24H241. For a Mac
 that boots both, build the bundle twice and give each its own OpenCore entries (`MaxKernel 24.99.99` for the Sequoia one,
 `MinKernel 25.0.0` for the Tahoe one). Boot-args of the Wi-Fi menu part that matter on Sequoia:
 
